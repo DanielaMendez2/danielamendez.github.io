@@ -1,0 +1,9 @@
+# Documentos: agregar únicamente copias autorizadas de forma explícita.
+*.pdf
+*.PDF
+*.docx
+*.db
+*.sqlite*
+.env
+Thumbs.db
+.DS_Store
